@@ -310,3 +310,11 @@ figure img{border:none}
 #p-service .pdl dd{font-size:14px}
 #p-service .col:last-child .panel figcaption{background:var(--yellow)}
 .contact .eyebrow{display:inline-block;background:var(--cyan);border:3px solid var(--ink);padding:3px 10px;box-shadow:4px 4px 0 var(--ink);font-size:12px;margin-top:8px!important}
+
+/* ---- about v3 (horizontal timeline) */
+@media (min-width:901px){
+  #about .timeline.h::before{display:none}
+  #about .timeline.h li{display:block;padding:10px 12px}
+  #about .kv>div{border-bottom:none;border-right:4px solid var(--ink)}
+  #about .kv>div:last-child{border-right:none}
+}

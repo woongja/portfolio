@@ -312,4 +312,11 @@ table.res:not(.safe) td:nth-child(4),table.res:not(.safe) td:nth-child(6),table.
     radial-gradient(circle 80px at calc(100% - 200px) 40px,rgba(255,255,255,.8),rgba(255,255,255,0) 100%),
     radial-gradient(circle 150px at calc(100% - 160px) 20px,#D4F3EA 0 72%,#BDE9DB 94%,rgba(189,233,219,0) 100%);
 }
-</style>
+
+/* ---- about v3 (horizontal timeline) */
+@media (min-width:901px){
+  #about .timeline.h::before{top:4px;height:10px;left:0;right:0}
+  #about .timeline.h li{padding-top:30px}
+  #about .timeline.h li::before{top:0;left:0}
+  #about .kv>div{padding:14px 20px}
+}
