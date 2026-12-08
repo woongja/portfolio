@@ -891,6 +891,56 @@ table.res:not(.safe) td:nth-child(4),table.res:not(.safe) td:nth-child(6),table.
   #about .timeline.h li::before{top:0;left:0}
   #about .kv>div{padding:14px 20px}
 }
+
+/* About: wider reading area and larger, responsive typography. Scoped to this slide. */
+#about>.wrap{max-width:1520px;padding-inline:clamp(20px,2.4vw,40px)}
+#about .sec-head{gap:10px;margin-bottom:24px}
+#about .sec-head h2{font-size:clamp(32px,3vw,44px)}
+#about .sec-head p{max-width:1200px;font-size:17px;line-height:1.6}
+#about .about-grid{gap:26px}
+#about .timeline .when{font-size:15px;line-height:1.35}
+#about .timeline .what{font-size:16px;line-height:1.45;font-weight:700}
+#about .timeline .note{font-size:15px;line-height:1.5}
+#about .kv{gap:16px}
+#about .kv>div{min-width:0;padding:20px 22px}
+#about .kv h3{font-size:20px;line-height:1.3;margin-bottom:10px}
+#about .kv h3.h3-2{margin-top:18px;margin-bottom:8px}
+#about .kv p,#about .kv li{font-size:16px;line-height:1.55}
+#about .kv .sub{font-size:15px;line-height:1.5}
+#about .kv .deg{font-weight:700;line-height:1.5}
+#about .kv .edu2{margin-top:14px}
+#about .kv ul{padding-left:20px}
+#about .kv li+li{margin-top:4px}
+#about .kv .exp-group{font-size:16px;font-weight:700;margin:12px 0 6px}
+#about .kv ul+.exp-group{margin-top:16px}
+#about .kv .irow{display:block;font-size:16px;line-height:1.5}
+#about .kv .ilab{display:block;font-size:16px;font-weight:700;margin-bottom:2px}
+#about .kv .irow+.irow{margin-top:9px}
+#about .kv li .sub{white-space:normal}
+#about .kv p,#about .kv li,#about .timeline .what,#about .timeline .note{overflow-wrap:anywhere}
+@media(min-width:1200px){
+  #about .timeline.h{gap:18px}
+  #about .timeline.h .when{font-size:15px}
+  #about .timeline.h .what{font-size:17px;line-height:1.4;margin-top:5px}
+  #about .timeline.h .note{font-size:15px;line-height:1.5;margin-top:5px}
+  #about .kv{grid-template-columns:minmax(0,1fr) minmax(0,1.42fr) minmax(0,1.12fr)}
+}
+@media(min-width:901px) and (max-width:1199px){
+  #about .timeline.h{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 20px}
+  #about .timeline.h::before{display:none}
+  #about .timeline.h .what{font-size:16px;line-height:1.45}
+  #about .timeline.h .note{font-size:15px;line-height:1.5}
+  #about .kv{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+  #about .kv>div:last-child{grid-column:1/-1}
+}
+@media(max-width:900px){
+  #about>.wrap{padding-inline:20px;margin-block:0 auto}
+  #about .sec-head{margin-bottom:20px}
+  #about .sec-head p{font-size:16px}
+  #about .about-grid{gap:20px}
+  #about .timeline li{padding-bottom:12px}
+  #about .kv>div{padding:20px}
+}
 </style>
 </head>
 <body>
